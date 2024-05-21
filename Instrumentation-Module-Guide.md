@@ -15,6 +15,9 @@ Instrumentation modules can be found at: https://github.com/newrelic/newrelic-ja
 
 	what things to update
 
+## Java Versions
+  Compiling instrumentation to target different versions of Java (toolchains). Limitations (LTS only)
+
 ## Instrumentation Jar Files
   False positive with security tools
 
@@ -50,3 +53,6 @@ https://github.com/newrelic/newrelic-java-agent/tree/main/newrelic-weaver/src/ma
 ## Tracers
 	Breakdown of different types
 
+## Testing
+Instrumentation tests
+   Can't write when weaving JDK classes, use combination of AITs and functional tests instead
